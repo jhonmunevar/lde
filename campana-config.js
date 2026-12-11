@@ -25,10 +25,10 @@ window.LDE = {
   recargoTransporte: 20000,        // zonas muy alejadas del centro
 
   /* MEDICIÓN */
-  googleAdsId: "AW-17792865431",   // ya existe en el sitio
+  googleAdsId: "AW-18629492201",   // cuenta Google Ads 748-903-6703 (lechoneriadelespinalia@gmail.com)
   // Crea estas conversiones en Google Ads (Objetivos > Conversiones) y pega la etiqueta:
-  convLlamadaClic:   "",           // ej. "AbCdEfGhIjk"  (clic en "Llamar")
-  convWhatsappClic:  "",           // ej. "LmNoPqRsTuv"  (clic en "WhatsApp")
-  convLlamadaWeb:    "",           // etiqueta de "Llamadas a un número en tu sitio web" (número de desvío de Google)
+  convLlamadaClic:   "LEKzCKi2psodEOn7nbNF",           // ej. "AbCdEfGhIjk"  (clic en "Llamar")
+  convWhatsappClic:  "36G8CKW2psodEOn7nbNF",           // ej. "LmNoPqRsTuv"  (clic en "WhatsApp")
+  convLlamadaWeb:    "ON3lCLvarModEOn7nbNF",           // etiqueta de "Llamadas a un número en tu sitio web" (número de desvío de Google)
   metaPixelId:       ""            // ej. "123456789012345" (Administrador de eventos de Meta)
 };
