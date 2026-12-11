@@ -4,7 +4,7 @@
    ========================================================== */
 window.LDE = {
   telefono: "3112815634",          // número para llamadas
-  whatsapp: "573112815634",        // número WhatsApp con indicativo
+  whatsapp: "573338110599",        // WhatsApp del chatbot (las llamadas siguen al 311)
 
   /* PRECIOS — reemplaza null por el valor en pesos (ej. 420000).
      Si un precio queda en null, la página muestra "Cotiza por WhatsApp". */
