@@ -30,5 +30,5 @@ window.LDE = {
   convLlamadaClic:   "LEKzCKi2psodEOn7nbNF",           // ej. "AbCdEfGhIjk"  (clic en "Llamar")
   convWhatsappClic:  "36G8CKW2psodEOn7nbNF",           // ej. "LmNoPqRsTuv"  (clic en "WhatsApp")
   convLlamadaWeb:    "ON3lCLvarModEOn7nbNF",           // etiqueta de "Llamadas a un número en tu sitio web" (número de desvío de Google)
-  metaPixelId:       ""            // ej. "123456789012345" (Administrador de eventos de Meta)
+  metaPixelId:       "1140147142140573"  // Pixel Lechoneria del Espinal (portafolio Meta)
 };
