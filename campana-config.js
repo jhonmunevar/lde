@@ -9,18 +9,17 @@ window.LDE = {
   /* PRECIOS — reemplaza null por el valor en pesos (ej. 420000).
      Si un precio queda en null, la página muestra "Cotiza por WhatsApp". */
   precios: [
-    { porciones: 20,  precio: 240000 },
-    { porciones: 30,  precio: 280000 },
-    { porciones: 40,  precio: 340000 },
-    { porciones: 50,  precio: 440000 },
-    { porciones: 60,  precio: 480000 },
-    { porciones: 70,  precio: 520000 },
-    { porciones: 80,  precio: 580000 },
-    { porciones: 100, precio: 650000 },
-    { porciones: 120, precio: 720000 },
-    { porciones: 150, precio: 900000 },
-    { porciones: 200, precio: 1200000 },
-    { porciones: 250, precio: 1490000 }
+    { porciones: 20,           precio: 250000 },
+    { porciones: 30,           precio: 290000 },
+    { porciones: 40,           precio: 350000 },
+    { porciones: 50,           precio: 450000 },
+    { porciones: 60,           precio: 490000 },
+    { porciones: 70,           precio: 530000 },
+    { porciones: 80,           precio: 600000 },
+    { porciones: 100,          precio: 750000 },
+    { porciones: 120,          precio: 840000 },
+    { porciones: 150,          precio: 980000 },
+    { porciones: 200,          precio: 1300000 }
   ],
   recargoTransporte: 20000,        // zonas muy alejadas del centro
 
